@@ -4,8 +4,6 @@
 
 Warm neutrals. Dense and calm. Made for people who like their terminal readable, not theatrical.
 
-<p align="center"><img src="assets/logo.svg?v=2" width="760" alt="Fluffless Prompt"></p>
-
 <img src="docs/screenshot-prompt.png" width="720" alt="Fluffless Prompt in zsh">
 
 ## What it shows
