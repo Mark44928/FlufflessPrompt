@@ -1,5 +1,9 @@
 # Fluffless Prompt
 
+[![CI](https://github.com/Mark44928/FlufflessPrompt/actions/workflows/ci.yml/badge.svg)](https://github.com/Mark44928/FlufflessPrompt/actions/workflows/ci.yml)
+[![Pages](https://github.com/Mark44928/FlufflessPrompt/actions/workflows/pages.yml/badge.svg)](https://github.com/Mark44928/FlufflessPrompt/actions/workflows/pages.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 **A quiet Oh My Zsh theme — directory, Git state, failure/status and a small clock. No boxes, no glyphs, no retro phosphor cosplay.**
 
 Warm neutrals. Dense and calm. Made for people who like their terminal readable, not theatrical.
