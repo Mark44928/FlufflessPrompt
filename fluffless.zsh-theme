@@ -42,12 +42,12 @@ _fluffless_prompt_git_cache_dir=""
 _fluffless_prompt_git_cache_out=""
 _fluffless_prompt_version="1.0.0"
 
-# 0 = clean, 1 = dirty, 2 = no-repo
+# 0 = dirty (caller shows the dot), 1 = clean
 _fluffless_git_is_dirty() {
-    git diff --quiet --ignore-submodules=dirty 2>/dev/null || return 1
-    git diff --cached --quiet --ignore-submodules=dirty 2>/dev/null || return 1
-    git ls-files --others --exclude-standard 2>/dev/null | grep -q . || return 1
-    return 0
+    git diff --quiet --ignore-submodules=dirty 2>/dev/null || return 0
+    git diff --cached --quiet --ignore-submodules=dirty 2>/dev/null || return 0
+    git ls-files --others --exclude-standard 2>/dev/null | grep -q . && return 0
+    return 1
 }
 
 _fluffless_prompt_git() {
@@ -61,7 +61,6 @@ _fluffless_prompt_git() {
 
     # Cache by directory so deep prompt cycles do not fork git all the time.
     if [[ "$_fluffless_prompt_git_cache_dir" == "$PWD" && $(( now - _fluffless_prompt_git_cache_epoch )) -lt $FLUFFLESS_GIT_CACHE_TTL ]]; then
-        [[ -z "$_fluffless_prompt_git_cache_out" ]]
         return
     fi
 
