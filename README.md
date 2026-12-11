@@ -10,6 +10,12 @@ Warm neutrals. Dense and calm. Made for people who like their terminal readable,
 
 <img src="docs/screenshot-prompt.png" width="720" alt="Fluffless Prompt in zsh">
 
+<!-- screenshots -->
+
+## Screenshots
+
+![Fluffless Prompt site (live)](docs/screenshot-web.png)
+
 ## What it shows
 
 Left side: current directory, Git branch, optional dirty marker and the prompt marker.
