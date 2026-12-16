@@ -1,7 +1,7 @@
 #!/data/data/com.termux/files/usr/bin/env python3
 """Fluffless Prompt preview — render a sample of the prompt.
 
-Shows what the prompt looks like (directory, Git state, exit code, clock).
+Shows what the prompt looks like (directory, Git state, clock).
 No dependencies.
 
 Usage:
@@ -13,9 +13,7 @@ import os
 import sys
 
 GREEN = "\033[92m"
-BLUE = "\033[94m"
 DIM = "\033[2m"
-RED = "\033[91m"
 RESET = "\033[0m"
 
 
